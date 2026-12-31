@@ -602,7 +602,3 @@ This class treats basic matters of Bezout's Identity.
 ## 7. LICENSE
 
 [MIT](LICENSE)
-
-***
-
-Copyright 2023 - 2025 macocci7.
